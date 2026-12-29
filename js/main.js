@@ -419,7 +419,7 @@ function buildQuizRows() {
                 if (!localStorage.getItem('gsrtc_logged_user')) {
                     openLoginPrompt();
                 } else {
-                    openPaywall();
+                    return;
                 }
             } else {
                 localStorage.setItem('last_active_subject', currentSubject);
